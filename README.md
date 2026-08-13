@@ -126,7 +126,7 @@ towards:
 
 
 ### Repository Structure
-
+``` text
 ShopEase-Ecommerce-EDSS/
 │
 ├── README.md
@@ -159,6 +159,8 @@ ShopEase-Ecommerce-EDSS/
     ├── Excel_Data_Model.png
     ├── dashboard_suite.png
     └── decision_support.png
+```
+---
 
 ## 👤 Author
 
