@@ -100,6 +100,8 @@ Decision-Support Metrics
 Priority & Recommended Action
 
 ---
+
+
 ## 💼 Business Value
 
 ShopEase EDSS helps management answer questions such as:
