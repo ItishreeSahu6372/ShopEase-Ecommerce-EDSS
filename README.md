@@ -164,7 +164,7 @@ ShopEase-Ecommerce-EDSS/
 
 ## 👤 Author
 
-**Micky**
+**Itishree Sahu**
 
 B.Tech Computer Science & Engineering  
 Data Analytics & Business Intelligence
