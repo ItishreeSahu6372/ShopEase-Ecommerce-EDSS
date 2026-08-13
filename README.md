@@ -21,6 +21,20 @@
 - 🔗 **Dashboard navigation** through a dedicated Home page
 - 🧠 **Dynamic Decision Support System** for converting metrics into business actions
 - 🎯 **Priority → Action → Expected Impact** using rule-based logic
+  
+---
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| **MySQL** | Relational database and data storage |
+| **SQL** | Data cleaning, validation and business analysis |
+| **Microsoft Excel** | Data modeling, PivotTables and dashboard development |
+| **Excel Data Model** | Connecting and analyzing multiple related tables |
+| **PivotTables** | Dynamic aggregation and KPI generation |
+| **Slicers & Timeline** | Interactive dashboard filtering |
+| **Excel Formulas** | Dynamic decision-support rules and recommendations |
+| **GitHub** | Version control and project documentation |
 
 ---
 
@@ -54,25 +68,69 @@
 
 ## 🧠 Dynamic Decision Support
 
-The project goes beyond conventional dashboard reporting by adding a **rule-based decision-support layer**.
+The project extends traditional dashboard reporting with a rule-based decision-support layer.
 
-<p align="center">
-  <img src="images/decision_support.png" alt="ShopEase Dynamic Decision Support" width="900">
-</p>
-
-The system evaluates selected business metrics across four areas:
+The system evaluates business evidence across four areas:
 
 **Sales · Customer Experience · Product · Payments**
 
-### Decision Flow
+It converts changing business metrics into:
+
+**Priority → Recommended Action → Expected Business Impact**
+
+The decision-support layer uses Excel formulas and PivotTable-linked values so that recommendations respond to changes in the underlying analytical results.
+
+---
+
+### Dynamic Workflow
 
 ```text
-Business Metric
+Underlying Data
       ↓
-Priority Evaluation
+MySQL / Excel Data Model
       ↓
-High / Medium / Stable
+PivotTables
       ↓
-Recommended Action
+Slicers & Timeline
       ↓
-Expected Business Impact
+Updated KPIs & Charts
+      ↓
+Decision-Support Metrics
+      ↓
+Priority & Recommended Action
+---
+
+### Repository Structure
+
+ShopEase-Ecommerce-EDSS/
+│
+├── README.md
+├── LICENSE
+│
+├── database/
+│       └── 05_business_queries/
+|            ├──  01_executive_kpis.sql
+│            ├── 02_sales_analysis.sql
+│            ├── 03_customer_analysis.sql
+│            ├── 04_data_cleaning.sql
+│            ├── 04_product_seller_analysis.sql
+│            ├── 05_reviews_operations.sql
+|   ├── 01_create_tables.sql
+│   ├── 02_load_data
+|   ├── 03_data_profiling
+|   ├── 04_data_cleaning
+│   └── import_view.sql
+│
+├── documentation/
+│   ├── Data_Cleaning_Log.xlsx
+│   └── Data_Quality_Report.docx
+│
+├── excel/
+│   └── EDSS-ShopEase.xlsx
+│
+└── images/
+    ├── home_page.png
+    ├── system_architecture.png
+    ├── Excel_Data_Model.png
+    ├── dashboard_suite.png
+    └── decision_support.png
