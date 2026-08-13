@@ -98,7 +98,30 @@ Updated KPIs & Charts
 Decision-Support Metrics
       ↓
 Priority & Recommended Action
+
 ---
+## 💼 Business Value
+
+ShopEase EDSS helps management answer questions such as:
+
+- Where is revenue concentrated?
+- Which product categories generate the most revenue?
+- How are customers distributed geographically?
+- What is the overall customer review experience?
+- Which payment methods dominate transactions?
+- Which business areas require attention?
+- What action can be considered based on the available evidence?
+
+The project moves beyond:
+
+**"What happened?"**
+
+towards:
+
+**"What should we pay attention to, and what action can be considered?"**
+
+---
+
 
 ### Repository Structure
 
@@ -134,3 +157,18 @@ ShopEase-Ecommerce-EDSS/
     ├── Excel_Data_Model.png
     ├── dashboard_suite.png
     └── decision_support.png
+
+## 👤 Author
+
+**Micky**
+
+B.Tech Computer Science & Engineering  
+Data Analytics & Business Intelligence
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+See the [LICENSE](LICENSE) file for details.
